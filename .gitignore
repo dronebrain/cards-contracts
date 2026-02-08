@@ -1,0 +1,8 @@
+AGENTS.*
+schemas
+/shared/
+local/
+*.db
+*.sqlite
+*.parquet
+*.jsonl
